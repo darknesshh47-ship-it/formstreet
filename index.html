@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FORMSTREET — Official Store</title>
+
+    <meta name="description" content="FORMSTREET — магазин современной одежды и сумок. Предзаказ 15 дней. Доставка по всему Бишкеку.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- THREE.JS -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+
+</head>
+
+<body>
+
+    <!-- INTRO ANIMATION -->
+
+    <div class="intro" id="intro">
+
+        <div class="intro-bar"></div>
+
+        <div class="intro-title" id="introTitle"></div>
+
+    </div>
+
+
+    <!-- FALLING CARTS BACKGROUND -->
+
+    <div class="falling-carts" id="fallingCarts"></div>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+
+            <img
+                src="images/logo.png"
+                alt="FORMSTREET"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='block'"
+            >
+
+            <div class="logo-placeholder">
+                FORMSTREET
+            </div>
+
+        </div>
+
+
+        <nav class="socials">
+
+            <a href="https://t.me/eldiarz" target="_blank" rel="noopener noreferrer">
+                TELEGRAM ↗
+            </a>
+
+            <a href="https://www.tiktok.com/@formstreet312" target="_blank" rel="noopener noreferrer">
+                TIKTOK ↗
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <!-- 3D MODEL -->
+
+        <div class="hero-model">
+
+            <canvas id="model3D"></canvas>
+
+        </div>
+
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                NEW STREETWEAR COLLECTION
+            </div>
+
+
+            <h1>
+                FORM<br>
+                <span>STREET.</span>
+            </h1>
+
+
+            <p class="hero-description">
+
+                Современный стиль.
+                Минимализм.
+                Уличная эстетика и вещи,
+                которые говорят за тебя.
+
+                <br><br>
+
+                Добро пожаловать в FORMSTREET.
+
+            </p>
+
+
+            <a href="#catalog" class="hero-button">
+
+                СМОТРЕТЬ КАТАЛОГ →
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MARQUEE -->
+
+    <div class="marquee">
+
+        <div class="marquee-content">
+
+            <span>
+                FORMSTREET ✦ STREETWEAR ✦ NEW COLLECTION ✦ PREORDER ✦
+            </span>
+
+            <span>
+                FORMSTREET ✦ STREETWEAR ✦ NEW COLLECTION ✦ PREORDER ✦
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- CATALOG -->
+
+    <section class="catalog" id="catalog">
+
+
+        <div class="section-heading">
+
+            <small>
+                OUR COLLECTION / 2026
+            </small>
+
+            <h2>
+                КАТАЛОГ.
+            </h2>
+
+        </div>
+
+
+        <!-- CLOTHES -->
+
+        <div class="category-title">
+
+            <h3>
+                ОДЕЖДА
+            </h3>
+
+            <span>
+                01 — CLOTHING
+            </span>
+
+        </div>
+
+
+        <div class="slider">
+
+            <div class="slider-track" id="clothesTrack"></div>
+
+        </div>
+
+
+        <!-- BAGS -->
+
+        <div class="category-title">
+
+            <h3>
+                СУМКИ
+            </h3>
+
+            <span>
+                02 — BAGS
+            </span>
+
+        </div>
+
+
+        <div class="slider">
+
+            <div class="slider-track" id="bagsTrack"></div>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- PREORDER SECTION -->
+
+    <section class="preorder-section">
+
+        <small>
+            IMPORTANT INFORMATION
+        </small>
+
+
+        <h2>
+            ТВОЙ СТИЛЬ.<br>
+            ТВОЙ ВЫБОР.
+        </h2>
+
+
+        <p>
+
+            Все товары доступны по предзаказу.
+
+            <br>
+
+            После оформления заказа начинается ожидание доставки.
+
+        </p>
+
+
+        <div class="days">
+
+            PREORDER · 15 DAYS
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+
+        <div class="footer-top">
+
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    FORMSTREET.
+                </div>
+
+
+                <p class="footer-text">
+
+                    Streetwear для тех,
+                    кто выбирает собственный стиль.
+
+                    Минимализм — это больше,
+                    чем просто мода.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-links">
+
+                <a href="https://t.me/eldiarz" target="_blank" rel="noopener noreferrer">
+                    TELEGRAM ↗
+                </a>
+
+                <a href="https://www.tiktok.com/@formstreet312" target="_blank" rel="noopener noreferrer">
+                    TIKTOK ↗
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="delivery">
+
+            ДОСТАВКА ПО ВСЕМУ БИШКЕКУ.
+
+        </div>
+
+
+
+        <div class="copyright">
+
+            <span>
+                © 2026 FORMSTREET
+            </span>
+
+            <span>
+                ALL RIGHTS RESERVED.
+            </span>
+
+        </div>
+
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
